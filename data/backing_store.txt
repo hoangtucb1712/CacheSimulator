@@ -1,0 +1,7 @@
+"Long_gay" "800000"
+"Hieu" "Gay"
+"student" "Hoang"
+"age" "20"
+"score" "9.5"
+"academy" "Military Technical Academy"
+"A" "5600"

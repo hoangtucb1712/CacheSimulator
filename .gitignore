@@ -1,0 +1,32 @@
+# File thuc thi
+*.exe
+*.out
+
+# File bien dich
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Thu muc build (CMake va cac cong cu bien dich)
+build/
+cmake-build-*/
+out/
+Debug/
+Release/
+
+# File tam va file log
+*.log
+*.tmp
+*.temp
+
+# Cau hinh ca nhan cua Visual Studio
+.vs/
+
+# File he thong
+.DS_Store
+Thumbs.db
